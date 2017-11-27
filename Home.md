@@ -1,4 +1,5 @@
 **I Introducción**
+
 Pendiente.
 
 **II Objetivo**
@@ -8,5 +9,7 @@ Desarrollar un prototipo de una aplicación cliente-servidor que implemente un j
 **III. Requisitos para el prototipo.**
 
 [Requisitos del sistema.](Requisitos_del_sistema)
+
 [Requisitos de documentación.](Requisitos-de-documentacion)
+
 [Rúbrica de evaluación del prototipo final.](Rubrica-de-evaluacion-del-prototipo-final)
